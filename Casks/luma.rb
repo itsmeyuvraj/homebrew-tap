@@ -1,6 +1,6 @@
 cask "luma" do
   version "1.0.0"
-  sha256 "e1134b3b1b1a892873e78fad8f209d0ff957663e3ebb409507979c77b4113916"
+  sha256 "be9475535aa80f7e6f26272a5ae26d1e3274d46663b2b1f5d1a718a74742b04e"
 
   url "https://raw.githubusercontent.com/itsmeyuvraj/homebrew-tap/main/Luma-#{version}.zip"
 
