@@ -8,5 +8,5 @@ cask "luma" do
   desc "High‑performance macOS media player"
   homepage "https://github.com/itsmeyuvraj/Luma"
 
-  app "Luma-#{version}/Luma.app"
+  app "dist/Luma.app"
 end
