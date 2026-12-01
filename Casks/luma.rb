@@ -23,4 +23,11 @@ cask "luma" do
     "~/Library/Preferences/com.luma.player.app.plist",
     "~/Library/Saved Application State/com.luma.player.app.savedState",
   ]
+
+  caveats <<~EOS
+    Luma is ad-hoc signed (unnotarized). On a fresh Mac, if macOS Gatekeeper blocks launch, run:
+      xattr -cr /Applications/Luma.app
+    or install with:
+      brew install --cask --no-quarantine itsmeyuvraj/tap/luma
+  EOS
 end
